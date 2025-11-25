@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Feedback Form</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'poppins', sans-serif;
+            padding: 2em 0;
+        }
+
+        .main-cont {
+            text-align: center;
+        }
+
+        .main-cont h1 span {
+            color: rgb(93, 0, 255);
+        }
+
+        .feedback-cont {
+            margin-top: 5em;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 3em;
+            flex-wrap: wrap;
+        }
+
+        .feedback-cont div {
+            box-shadow: 0 0 4px 1px rgb(199, 199, 199);
+            padding: 2em;
+            min-width: 80px;
+            cursor: pointer;
+            border-radius: 1em;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: background-color 0.3s ease-in;
+        }
+
+        .feedback-cont p {
+            transition: color 0.3s ease-in;
+
+        }
+
+        .very-bad:hover {
+
+            background-color: red;
+            color: white;
+        }
+
+        .bad:hover {
+
+            background-color: orange;
+            color: white;
+        }
+
+        .okay:hover {
+
+            background-color: yellow;
+            color: white;
+        }
+
+        .good:hover {
+
+            background-color: blue;
+            color: white;
+        }
+
+        .excellent:hover {
+
+            background-color: lime;
+            color: white;
+
+        }
+
+
+
+
+        .form-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 2em;
+            gap: 2em;
+
+        }
+
+        .form-info textarea {
+            padding: 1em;
+        }
+
+        #submit-btn {
+            border-radius: 1em;
+            padding: 1em 2em;
+            align-self: center;
+            border: none;
+            background: blue;
+            color: white;
+
+        }
+
+        .feedback-disp {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, 300px);
+            gap: 3em;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .feedback-card {
+            box-shadow: 0 0 4px 1px rgb(199, 199, 199);
+            padding: 1em 2em;
+            text-align: center;
+            border-radius: 2em;
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="main-cont">
+        <h1>Help Us <span>Craft</span> Better <span>Moments</span></h1>
+        <form action="">
+            <div class="feedback-cont">
+                <div class="very-bad emoji">
+                    <p>Very Bad</p>
+                </div>
+                <div class="bad emoji">
+                    
+                    <p>Bad</p>
+                </div>
+                <div class="okay emoji">
+                    
+                    <p>Okay</p>
+                </div>
+                <div class="good emoji">
+                    
+                    <p>Good</p>
+                </div>
+                <div class="excellent emoji">
+                    
+                    <p>Excellent</p>
+                </div>
+            </div>
+            <div class="form-info">
+                <label for="feedback"><b>Feedback :</b></label>
+
+                <textarea name="feedback" id="feedback" rows="10" cols="60"></textarea>
+                <input id="submit-btn" type="submit" value="Submit">
+
+            </div>
+            <div class="feedback-disp">
+                <div class="feedback-card">
+                    <p style="color: red;">Very Bad</p>
+                   
+                    <p>This experience was extremely disappointing and frustrating. Nothing worked as expected, the
+                        service felt careless, and the overall process was slow and confusing. I left completely unhappy
+                        with the outcome.</p>
+                </div>
+                <div class="feedback-card">
+                    <p style="color: orange;">Bad</p>
+                    
+                    <p> The experience was below average and lacked proper organization. There were delays, unclear
+                        responses, and small issues throughout. It wasn’t terrible, but it definitely did not feel
+                        satisfying or smooth.</p>
+                </div>
+                <div class="feedback-card">
+                    <p style="color: blue;">Good</p>
+                    <p>This was a pleasant and smooth experience with only minor issues. The service was reliable,
+                        communication was clear, and the process felt well-handled. Overall, I felt satisfied and
+                        comfortable with everything.</p>
+                </div>
+                <div class="feedback-card">
+                    <p style="color: lime;">Excellent</p>
+                    
+                    <p>The experience was outstanding from start to finish. Everything worked perfectly, the service was
+                        quick, and communication was clear. It felt truly professional and exceeded expectations in
+                        every part.</p>
+                </div>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
